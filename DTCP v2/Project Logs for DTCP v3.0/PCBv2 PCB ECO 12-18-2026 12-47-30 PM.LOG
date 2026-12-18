@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=I2C_SCL_MCU Pin=U1-4
+Removed Pin From Net: NetName=I2C_SDA_MCU Pin=U1-5
+Added Pin To Net: NetName=I2C_SDA_MCU Pin=U1-4
+Added Pin To Net: NetName=I2C_SCL_MCU Pin=U1-5

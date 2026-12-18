@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=NetR14_1 Pin=U1-4
+Removed Pin From Net: NetName=I2C_SDA_MCU Pin=U1-15
+Removed Pin From Net: NetName=I2C_SCL_MCU Pin=U1-16
+Added Pin To Net: NetName=I2C_SCL_MCU Pin=U1-4
+Added Pin To Net: NetName=I2C_SDA_MCU Pin=U1-5
+Added Pin To Net: NetName=NetR14_1 Pin=U1-15
+Added Member To Class: ClassName=U_Boost 12V Member=Component U2 LTC3122EDE#PBF
